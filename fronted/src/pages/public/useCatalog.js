@@ -10,7 +10,7 @@ export const FEATURED = [
     label: 'eBook',
     theme: 'green',
     blurb: 'Njoki’s father has planned her future. When she falls for Okoth, she must decide how far she’ll go to choose a life of her own.',
-    cover: '/images/my-vows.jpeg', // new cover always wins over the stored one
+    fallbackCover: '/images/my-vows.jpeg', // used only if no cover is uploaded in admin
   },
   {
     key: 'justonetext',
